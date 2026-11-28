@@ -1,1 +1,0 @@
-Temporary file to expose the About section; will be removed with its branch.
